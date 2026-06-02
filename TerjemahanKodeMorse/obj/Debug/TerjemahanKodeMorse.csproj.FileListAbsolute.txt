@@ -1,0 +1,11 @@
+C:\Sekolah\rizal\TerjemahanKodeMorse\TerjemahanKodeMorse\bin\Debug\TerjemahanKodeMorse.exe.config
+C:\Sekolah\rizal\TerjemahanKodeMorse\TerjemahanKodeMorse\bin\Debug\TerjemahanKodeMorse.exe
+C:\Sekolah\rizal\TerjemahanKodeMorse\TerjemahanKodeMorse\bin\Debug\TerjemahanKodeMorse.pdb
+C:\Sekolah\rizal\TerjemahanKodeMorse\TerjemahanKodeMorse\obj\Debug\TerjemahanKodeMorse.csproj.AssemblyReference.cache
+C:\Sekolah\rizal\TerjemahanKodeMorse\TerjemahanKodeMorse\obj\Debug\TerjemahanKodeMorse.Form1.resources
+C:\Sekolah\rizal\TerjemahanKodeMorse\TerjemahanKodeMorse\obj\Debug\TerjemahanKodeMorse.Properties.Resources.resources
+C:\Sekolah\rizal\TerjemahanKodeMorse\TerjemahanKodeMorse\obj\Debug\TerjemahanKodeMorse.csproj.GenerateResource.cache
+C:\Sekolah\rizal\TerjemahanKodeMorse\TerjemahanKodeMorse\obj\Debug\TerjemahanKodeMorse.csproj.CoreCompileInputs.cache
+C:\Sekolah\rizal\TerjemahanKodeMorse\TerjemahanKodeMorse\obj\Debug\TerjemahanKodeMorse.exe
+C:\Sekolah\rizal\TerjemahanKodeMorse\TerjemahanKodeMorse\obj\Debug\TerjemahanKodeMorse.pdb
+C:\Sekolah\rizal\TerjemahanKodeMorse\TerjemahanKodeMorse\obj\Debug\TerjemahanKodeMorse.Form2.resources
